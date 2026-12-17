@@ -1,0 +1,11 @@
+data/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+catboost_info/
+*.gz
+*.zip
+*.pkl
+*.cbm
+*.npy
+*.npz
